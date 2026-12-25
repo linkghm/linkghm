@@ -31,7 +31,7 @@
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=linkghm&show_icons=true&theme=default&line_height=20" />
 </a> -->
 
-
+### Coding Activity
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://wakatime.com/share/@176bf9c8-e1db-48ea-8e93-c8cf9e7fe0da/1bf764cc-1edd-4d0d-8ca5-c344b10e8816.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://wakatime.com/share/@176bf9c8-e1db-48ea-8e93-c8cf9e7fe0da/c75c76e0-7945-4b21-b757-5a531fb715e0.svg" />
