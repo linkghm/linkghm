@@ -31,7 +31,7 @@
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=linkghm&show_icons=true&theme=default&line_height=20" />
 </a> -->
 
-### Weekly code statistics
+<!-- ### Weekly code statistics
 <!--START_SECTION:waka-->
 
 ```txt
@@ -44,7 +44,9 @@ Markdown   23 mins               █░░░░░░░░░░░░░░�
 JSON       12 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.35 %
 ```
 
-<!--END_SECTION:waka-->
+<!--END_SECTION:waka--> -->
+
+<figure><embed src="https://wakatime.com/share/@176bf9c8-e1db-48ea-8e93-c8cf9e7fe0da/c75c76e0-7945-4b21-b757-5a531fb715e0.svg"></embed></figure>
 
 ---
  ![visitors](https://visitor-badge.laobi.icu/badge?page_id=linkghm.linkghm)
