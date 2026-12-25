@@ -34,7 +34,7 @@
 <!-- ### Weekly code statistics
 <!--START_SECTION:waka-->
 
-```txt
+<!-- ```txt
 From: 24 October 2026 - To: 31 October 2026
 
 Python     5 hrs 38 mins         ████████████████▒░░░░░░░░   65.38 %
@@ -44,7 +44,7 @@ Markdown   23 mins               █░░░░░░░░░░░░░░�
 JSON       12 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.35 %
 ```
 
-<!--END_SECTION:waka--> -->
+<!--END_SECTION:waka--> --> -->
 
 <figure><embed src="https://wakatime.com/share/@176bf9c8-e1db-48ea-8e93-c8cf9e7fe0da/c75c76e0-7945-4b21-b757-5a531fb715e0.svg"></embed></figure>
 
